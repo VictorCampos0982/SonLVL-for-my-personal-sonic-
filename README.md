@@ -37,6 +37,6 @@ This project is a derivative work based on the original open-source SonLVL codeb
 •	Sonic Retro and all official contributors for maintaining the original tool and supporting the Sonic hacking community.
 
 ________________________________________
-Descrição curta (campo About do repositório):
+
 Custom, enhanced fork of SonLVL (by MainMemory / Sonic Retro), developed with Grokbot exclusively for my private, unreleased Sonic 1 C++ native port.
 
