@@ -1,0 +1,24 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SonLVL.GUI", "SonLVL\SonLVL.GUI.csproj", "{934ED80F-F466-423E-8203-9A3F35583323}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SonLVL.API", "SonLVLAPI\SonLVL.API.csproj", "{01D2110B-F4E7-4914-8781-8B1C24D888AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{934ED80F-F466-423E-8203-9A3F35583323}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{934ED80F-F466-423E-8203-9A3F35583323}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{934ED80F-F466-423E-8203-9A3F35583323}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{934ED80F-F466-423E-8203-9A3F35583323}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01D2110B-F4E7-4914-8781-8B1C24D888AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01D2110B-F4E7-4914-8781-8B1C24D888AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01D2110B-F4E7-4914-8781-8B1C24D888AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01D2110B-F4E7-4914-8781-8B1C24D888AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
